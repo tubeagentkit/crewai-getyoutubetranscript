@@ -10,7 +10,7 @@ The API fetches transcripts on its own servers, so it works from cloud servers w
 pip install crewai-getyoutubetranscript
 ```
 
-Get an API key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard) (free tier included):
+Get an API key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard) (see [pricing](https://getyoutubetranscript.com/pricing) for plans and credits):
 
 ```bash
 export GETYOUTUBETRANSCRIPT_API_KEY=sk_live_...
