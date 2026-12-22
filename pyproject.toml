@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "crewai-getyoutubetranscript"
-version = "0.1.0"
+version = "0.1.1"
 description = "YouTube transcript tools for CrewAI agents: get YouTube video transcripts with timestamps, search YouTube, and list channel videos, via the GetYouTubeTranscript API."
 readme = "README.md"
 requires-python = ">=3.10"
