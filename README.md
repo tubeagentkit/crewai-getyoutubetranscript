@@ -4,6 +4,8 @@ YouTube transcript tools for [CrewAI](https://www.crewai.com) agents, powered by
 
 The API fetches transcripts on its own servers, so it works from cloud servers without proxies, and without `RequestBlocked` / `IpBlocked` errors.
 
+Setup guide with examples: [YouTube transcripts in CrewAI](https://getyoutubetranscript.com/integrations/crewai). Package: [PyPI](https://pypi.org/project/crewai-getyoutubetranscript/).
+
 ## Install
 
 ```bash
